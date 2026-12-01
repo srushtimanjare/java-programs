@@ -1,0 +1,14 @@
+class Student {
+    Student() {
+        this(101);
+        System.out.println("Default Constructor");
+    }
+
+    Student(int id) {
+        System.out.println("Student ID: " + id);
+    }
+
+    public static void main(String[] args) {
+        Student s1 = new Student();
+    }
+}
