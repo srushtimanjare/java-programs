@@ -1,0 +1,15 @@
+class Student {
+    void display() {
+        System.out.println("Hello Srushti");
+    }
+
+    void display(int a) {
+        System.out.println("Number: " + a);
+    }
+
+    public static void main(String[] args) {
+        Student s1 = new Student();
+        s1.display();
+        s1.display(10);
+    }
+}
