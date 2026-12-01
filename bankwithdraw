@@ -1,0 +1,30 @@
+class InsufficientBalanceException extends Exception {
+    InsufficientBalanceException(String message) {
+        super(message);
+    }
+}
+
+class Bank {
+    int balance = 5000;
+
+    void withdraw(int amount) throws InsufficientBalanceException {
+        if (amount > balance) {
+            throw new InsufficientBalanceException("Insufficient Balance");
+        } else {
+            balance = balance - amount;
+            System.out.println("Withdrawal Successful");
+            System.out.println("Remaining Balance: " + balance);
+        }
+    }
+
+    public static void main(String[] args) {
+        Bank b1 = new Bank();
+
+        try {
+            b1.withdraw(6000);
+        }
+        catch (InsufficientBalanceException e) {
+            System.out.println(e.getMessage());
+        }
+    }
+}
