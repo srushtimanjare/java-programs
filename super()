@@ -1,0 +1,16 @@
+class Animal {
+    Animal() {
+        System.out.println("Parent class constructor");
+    }
+}
+
+class Dog extends Animal {
+    Dog() {
+        super();
+        System.out.println("Child class constructor");
+    }
+
+    public static void main(String[] args) {
+        Dog d1 = new Dog();
+    }
+}
