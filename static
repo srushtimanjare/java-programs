@@ -1,0 +1,9 @@
+class Student {
+    static void display() {
+        System.out.println("My name is Srushti");
+    }
+
+    public static void main(String[] args) {
+        Student.display();
+    }
+}
