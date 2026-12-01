@@ -1,0 +1,16 @@
+import java.io.*;
+
+class Main {
+    static void display() throws IOException {
+        throw new IOException("File error occurred");
+    }
+
+    public static void main(String[] args) {
+        try {
+            display();
+        }
+        catch (IOException e) {
+            System.out.println(e.getMessage());
+        }
+    }
+}
